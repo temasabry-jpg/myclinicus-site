@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyClinicus | Pharmacist-led Chronic Care Management consulting</title>
+<meta name="description" content="MyClinicus helps primary care clinics build Chronic Care Management (CCM) programs their own staff can run, with clinical pharmacist setup, training and oversight. RPM program support on your existing vendor.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect x='17' y='3' width='14' height='42' rx='7' fill='%232563EB'/%3E%3Crect x='3' y='17' width='42' height='14' rx='7' fill='%230B1B33'/%3E%3Crect x='17' y='17' width='14' height='14' fill='%2360A5FA'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#0B1B33;background:#fff;-webkit-font-smoothing:antialiased}
+a{color:#2563EB}
+h1,h2,h3,p{margin:0}
+button{font:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.eyebrow{font-size:13px;font-weight:800;color:#2563EB;letter-spacing:.6px;text-transform:uppercase}
+.h2{font-size:42px;letter-spacing:-1.2px;font-weight:800;line-height:1.1}
+.lead{font-size:18px;line-height:1.6;color:#475569}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #EEF2F7}
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#0B1B33;font-weight:800;font-size:21px;letter-spacing:-.4px}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px;font-size:15px;font-weight:600}
+.links a{text-decoration:none;color:#475569;transition:color .2s}.links a:hover{color:#2563EB}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:999px;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:#2563EB;color:#fff !important;padding:15px 26px}
+.btn-primary:hover{background:#1D4ED8}
+.btn-ghost{background:#fff;color:#0B1B33;border:1px solid #DCE6FB;padding:15px 26px}
+.links .btn-primary{padding:11px 18px}
+.lift{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;text-align:left;background:#fff;border:1px solid #E2E8F0;border-radius:20px;padding:24px;color:#0B1B33;display:flex;flex-direction:column;gap:12px;cursor:pointer;text-decoration:none}
+.lift:hover,.lift:focus-visible{transform:translateY(-6px);box-shadow:0 18px 40px rgba(37,99,235,.16);border-color:#2563EB}
+.more{max-height:0;opacity:0;overflow:hidden;transition:max-height .35s ease,opacity .3s ease;font-size:15px;line-height:1.55;color:#475569}
+.lift:hover .more,.lift:focus .more,.lift:focus-within .more{max-height:160px;opacity:1}
+.arrow{display:inline-block;transition:transform .25s}.lift:hover .arrow{transform:translateX(5px)}
+.num{font-size:13px;font-weight:800;color:#2563EB}
+.title{font-size:19px;font-weight:800}
+.hero{background:#F5F8FF;text-align:center}
+.hero .wrap{display:flex;flex-direction:column;align-items:center;gap:22px}
+.pill{background:#fff;border:1px solid #DCE6FB;color:#2563EB;font-weight:700;font-size:13px;padding:8px 14px;border-radius:999px}
+.hero h1{font-size:60px;line-height:1.05;letter-spacing:-2px;font-weight:800;max-width:820px}
+.hero p{font-size:19px;line-height:1.6;color:#475569;max-width:640px}
+.hero-cards{width:100%;max-width:860px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:40px;text-align:left}
+.hero-cards .lift{border-radius:22px;padding:26px;gap:10px}
+.tabs{display:flex;gap:6px;background:#F1F5F9;padding:6px;border-radius:999px}
+.tab{border:none;border-radius:999px;padding:11px 30px;font-size:15px;font-weight:800;cursor:pointer;background:transparent;color:#475569}
+.tab[aria-selected="true"]{background:#2563EB;color:#fff}
+.panel[hidden]{display:none}
+.code{background:#EAF1FF;color:#1D4ED8;font-weight:700;font-size:13px;padding:5px 10px;border-radius:8px}
+.dark{background:#0B1B33;color:#fff}
+.dark .lift{background:#13284A;border-color:#1F3A66;color:#fff}
+.dark .more{color:#B9C7DD}
+.dot{width:40px;height:40px;border-radius:999px;background:#fff;color:#0B1B33;font-weight:800;display:flex;align-items:center;justify-content:center;transition:background .25s,color .25s}
+.dark .lift:hover .dot{background:#2563EB;color:#fff}
+.faq{background:#fff;border:1px solid #E2E8F0;border-radius:16px}
+.faq button{width:100%;background:none;border:none;padding:20px 22px;display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer;text-align:left;color:#0B1B33;font-size:17px;font-weight:700}
+.faq .plus{flex:none;width:30px;height:30px;border-radius:999px;background:#EAF1FF;color:#2563EB;display:flex;align-items:center;justify-content:center;font-size:20px;transition:transform .25s}
+.faq button[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq p{padding:0 22px 20px;font-size:15px;line-height:1.6;color:#475569}
+@media (max-width:640px){.hero h1{font-size:40px}.h2{font-size:32px}section{padding:64px 0}.links{gap:6px 16px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap nav">
+<a class="brand" href="#top"><svg width="32" height="32" viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="3" width="14" height="42" rx="7" fill="#2563EB"/><rect x="3" y="17" width="42" height="14" rx="7" fill="#0B1B33"/><rect x="17" y="17" width="14" height="14" fill="#60A5FA"/></svg>MyClinicus</a>
+<nav class="links" aria-label="Main">
+<a href="#programs">Programs</a>
+<a href="#workflow">The CCM cycle</a>
+<a href="#how">How we work</a>
+<a href="#faq">FAQ</a>
+<a class="btn btn-primary" href="#contact">Book a call</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section id="top" class="hero">
+<div class="wrap">
+<span class="pill">Clinical pharmacist-led CCM consulting</span>
+<h1>Build a CCM program<br>your team can run.</h1>
+<p>A clinical pharmacist sets up Chronic Care Management in your practice, trains your staff, and stays on for oversight, so it runs right and bills right.</p>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:4px">
+<a class="btn btn-primary" href="#contact">Book a 20-minute call</a>
+<a class="btn btn-ghost" href="#how">See how it works</a>
+</div>
+<div class="hero-cards">
+<a class="lift" href="#programs" data-tab="ccm">
+<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#EAF1FF"/><path d="M14 13h12M14 20h12M14 27h7" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round"/></svg>
+<span style="font-size:20px;font-weight:800">Chronic Care Management</span>
+<span style="font-size:15px;color:#475569">Our core service. Setup, staff training and ongoing clinical oversight.</span>
+<span style="font-size:14px;font-weight:700;color:#2563EB">Explore CCM <span class="arrow">→</span></span>
+</a>
+<a class="lift" href="#programs" data-tab="rpm">
+<svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#EAF1FF"/><path d="M10 21h5l3-6 4 11 3-5h5" stroke="#2563EB" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span style="font-size:20px;font-weight:800">RPM add-on</span>
+<span style="font-size:15px;color:#475569">Already have an RPM vendor, or choosing one? We build the workflows and train your team on it.</span>
+<span style="font-size:14px;font-weight:700;color:#2563EB">Explore RPM <span class="arrow">→</span></span>
+</a>
+</div>
+</div>
+</section>
+
+<section id="programs">
+<div class="wrap" style="display:flex;flex-direction:column;align-items:center;gap:28px">
+<h2 class="h2" style="text-align:center">Built in your practice. Run by your team.</h2>
+<div class="tabs" role="tablist" aria-label="Programs">
+<button class="tab" role="tab" id="tab-ccm" aria-controls="panel-ccm" aria-selected="true">CCM</button>
+<button class="tab" role="tab" id="tab-rpm" aria-controls="panel-rpm" aria-selected="false">RPM</button>
+</div>
+
+<div class="panel" id="panel-ccm" role="tabpanel" aria-labelledby="tab-ccm" style="width:100%;display:flex;flex-direction:column;align-items:center;gap:24px">
+<p class="lead" style="text-align:center;max-width:640px">Monthly care for patients with two or more chronic conditions, like hypertension, diabetes or COPD. We build the program and train your staff to run it.</p>
+<p style="font-size:13px;color:#64748B">Hover or tap a card for details</p>
+<div class="grid" style="width:100%">
+<button type="button" class="lift"><span class="num">01</span><span class="title">Program setup</span><span class="more">Eligibility review, consent process, care plan templates and a monthly workflow built for your clinic.</span></button>
+<button type="button" class="lift"><span class="num">02</span><span class="title">Staff training</span><span class="more">Your coordinators learn the calls, scripts, time rules and documentation, hands-on.</span></button>
+<button type="button" class="lift"><span class="num">03</span><span class="title">Pharmacist oversight</span><span class="more">Medication reviews, care plan sign-off and red flags escalated to the physician.</span></button>
+<button type="button" class="lift"><span class="num">04</span><span class="title">Monthly audit</span><span class="more">We check minutes and notes against CMS rules before anything is billed.</span></button>
+</div>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;align-items:center"><span style="font-size:13px;color:#64748B;margin-right:4px">Codes your team will document for:</span><span class="code">99490</span><span class="code">99439</span></div>
+</div>
+
+<div class="panel" id="panel-rpm" role="tabpanel" aria-labelledby="tab-rpm" hidden style="width:100%;flex-direction:column;align-items:center;gap:24px">
+<p class="lead" style="text-align:center;max-width:640px">Home blood pressure and glucose monitoring. You keep your own RPM vendor; we make the program around it work.</p>
+<p style="font-size:13px;color:#64748B">Hover or tap a card for details</p>
+<div class="grid" style="width:100%">
+<button type="button" class="lift"><span class="num">01</span><span class="title">Vendor-neutral</span><span class="more">We work with the RPM platform and devices you choose. We do not sell devices.</span></button>
+<button type="button" class="lift"><span class="num">02</span><span class="title">Workflow design</span><span class="more">Who reviews readings, when to call, and what to escalate, written down and simple.</span></button>
+<button type="button" class="lift"><span class="num">03</span><span class="title">Staff training</span><span class="more">Your team learns device onboarding, reading review and live follow-up calls.</span></button>
+<button type="button" class="lift"><span class="num">04</span><span class="title">Cost control</span><span class="more">Rules for inactive devices so you are not paying for patients who never send readings.</span></button>
+</div>
+<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;align-items:center"><span style="font-size:13px;color:#64748B;margin-right:4px">Codes your team will document for:</span><span class="code">99453</span><span class="code">99454</span><span class="code">99445</span><span class="code">99457</span><span class="code">99458</span></div>
+</div>
+</div>
+</section>
+
+<section id="workflow" style="background:#F5F8FF">
+<div class="wrap" style="display:flex;flex-direction:column;gap:32px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:680px">
+<span class="eyebrow">The CCM cycle, every month</span>
+<h2 class="h2">From your patient list to clean codes.</h2>
+<p class="lead" style="font-size:17px">This is the system your team learns and we oversee. Hover or tap each step.</p>
+</div>
+<div class="grid">
+<button type="button" class="lift"><span style="display:flex;align-items:center;justify-content:space-between"><span style="font-size:30px;font-weight:800;color:#2563EB;letter-spacing:-1px">01</span><span class="code" style="border-radius:999px">Your EHR</span></span><span class="title">Pull your patient list</span><span class="more">We start from your active patients and their diagnoses, with no extra work for your front desk.</span></button>
+<button type="button" class="lift"><span style="display:flex;align-items:center;justify-content:space-between"><span style="font-size:30px;font-weight:800;color:#2563EB;letter-spacing:-1px">02</span><span class="code" style="border-radius:999px">Eligibility</span></span><span class="title">Identify who qualifies</span><span class="more">Patients with two or more chronic conditions are flagged, consented and enrolled.</span></button>
+<button type="button" class="lift"><span style="display:flex;align-items:center;justify-content:space-between"><span style="font-size:30px;font-weight:800;color:#2563EB;letter-spacing:-1px">03</span><span class="code" style="border-radius:999px">Monthly</span></span><span class="title">Calls, care plans, documentation</span><span class="more">Your coordinators make the calls and log real minutes against an up-to-date care plan.</span></button>
+<button type="button" class="lift"><span style="display:flex;align-items:center;justify-content:space-between"><span style="font-size:30px;font-weight:800;color:#2563EB;letter-spacing:-1px">04</span><span class="code" style="border-radius:999px">Billing</span></span><span class="title">Generate the codes</span><span class="more">99490 and 99439 are assigned from documented time and checked before your biller submits.</span></button>
+</div>
+</div>
+</section>
+
+<section id="how" class="dark">
+<div class="wrap" style="display:flex;flex-direction:column;gap:36px">
+<h2 class="h2">How we work with your clinic</h2>
+<div class="grid">
+<button type="button" class="lift"><span class="dot">1</span><span class="title">Assess</span><span class="more">We review your patient panel, staff and current setup, and show you who qualifies.</span></button>
+<button type="button" class="lift"><span class="dot">2</span><span class="title">Build</span><span class="more">Workflows, consent, care plan templates and documentation standards, set up in your clinic.</span></button>
+<button type="button" class="lift"><span class="dot">3</span><span class="title">Train and launch</span><span class="more">Your staff is trained hands-on and supported through the first months of patient calls.</span></button>
+<button type="button" class="lift"><span class="dot">4</span><span class="title">Oversee</span><span class="more">Optional monthly pharmacist oversight and audits, so the program stays compliant.</span></button>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap grid" style="gap:32px">
+<div style="display:flex;flex-direction:column;gap:10px"><span style="font-size:36px;font-weight:800;color:#2563EB;letter-spacing:-1px">Clinical</span><span style="font-size:17px;font-weight:800">Pharmacist-led</span><span style="font-size:15px;line-height:1.55;color:#475569">A clinical pharmacist designs the workflows and oversees the care.</span></div>
+<div style="display:flex;flex-direction:column;gap:10px"><span style="font-size:36px;font-weight:800;color:#2563EB;letter-spacing:-1px">Since 2021</span><span style="font-size:17px;font-weight:800">CCM experience</span><span style="font-size:15px;line-height:1.55;color:#475569">Years of hands-on chronic care management work.</span></div>
+<div style="display:flex;flex-direction:column;gap:10px"><span style="font-size:36px;font-weight:800;color:#2563EB;letter-spacing:-1px">Your staff</span><span style="font-size:17px;font-weight:800">Your program</span><span style="font-size:15px;line-height:1.55;color:#475569">You own it. Your team runs it. We make sure it is done right.</span></div>
+<div style="display:flex;flex-direction:column;gap:10px"><span style="font-size:36px;font-weight:800;color:#2563EB;letter-spacing:-1px">Remote</span><span style="font-size:17px;font-weight:800">Works anywhere</span><span style="font-size:15px;line-height:1.55;color:#475569">Setup, training and oversight run remotely, with on-site visits when needed.</span></div>
+</div>
+</section>
+
+<section id="faq" style="background:#F5F8FF">
+<div class="wrap" style="max-width:800px;display:flex;flex-direction:column;gap:24px">
+<h2 class="h2" style="text-align:center">Questions clinics ask</h2>
+<div style="display:flex;flex-direction:column;gap:10px">
+<div class="faq"><button type="button" aria-expanded="true"><span>Do you provide RPM devices?</span><span class="plus">+</span></button><p>No. We are vendor-neutral. We work with the RPM platform you already use, or help you compare options.</p></div>
+<div class="faq"><button type="button" aria-expanded="false"><span>Do we need to hire new staff?</span><span class="plus">+</span></button><p hidden>Usually not. We train your existing staff, or help you hire one coordinator and train them.</p></div>
+<div class="faq"><button type="button" aria-expanded="false"><span>Who bills insurance?</span><span class="plus">+</span></button><p hidden>Your practice does. We make sure the documentation behind every code is solid.</p></div>
+<div class="faq"><button type="button" aria-expanded="false"><span>How do you keep billing compliant?</span><span class="plus">+</span></button><p hidden>We only count real work: live conversations, actual minutes and the required reading days.</p></div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap">
+<div style="background:#2563EB;color:#fff;border-radius:28px;padding:56px 40px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
+<div style="flex:999 1 420px;min-width:0;display:flex;flex-direction:column;gap:12px">
+<h2 style="font-size:38px;letter-spacing:-1px;font-weight:800">Is your clinic a fit?</h2>
+<p style="font-size:17px;line-height:1.6;color:#DBE7FF">A 20-minute call with Hatem Aboalam, clinical pharmacist and founder, is all it takes to find out. We work with clinics anywhere, remotely or on site.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px 24px;font-size:15px;font-weight:600">
+<a href="mailto:info@myclinicus.com" style="color:#fff">info@myclinicus.com</a>
+<a href="tel:+19725899308" style="color:#fff;text-decoration:none">972-589-9308</a>
+</div>
+</div>
+<a class="btn" href="mailto:info@myclinicus.com?subject=CCM%20consultation" style="flex:none;background:#fff;color:#1D4ED8;font-weight:800;padding:16px 28px;font-size:16px">Book a call →</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer style="border-top:1px solid #EEF2F7">
+<div class="wrap" style="padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between;font-size:14px;color:#64748B">
+<span>© 2026 MyClinicus · Collaborative Clinical Services</span>
+<span>Please don't send patient information by email.</span>
+</div>
+</footer>
+
+<script>
+(function(){
+  function show(which){
+    ['ccm','rpm'].forEach(function(k){
+      var on = k===which;
+      document.getElementById('tab-'+k).setAttribute('aria-selected', on);
+      var p = document.getElementById('panel-'+k);
+      if(on){p.hidden=false;p.style.display='flex';}else{p.hidden=true;p.style.display='none';}
+    });
+  }
+  document.getElementById('tab-ccm').addEventListener('click',function(){show('ccm')});
+  document.getElementById('tab-rpm').addEventListener('click',function(){show('rpm')});
+  document.querySelectorAll('[data-tab]').forEach(function(a){
+    a.addEventListener('click',function(){show(a.getAttribute('data-tab'))});
+  });
+  document.querySelectorAll('.faq button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var open = b.getAttribute('aria-expanded')==='true';
+      document.querySelectorAll('.faq button').forEach(function(o){o.setAttribute('aria-expanded','false');o.nextElementSibling.hidden=true;});
+      if(!open){b.setAttribute('aria-expanded','true');b.nextElementSibling.hidden=false;}
+    });
+  });
+})();
+</script>
+</body>
+</html>
