@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MyClinicus | Pharmacist-led Chronic Care Management consulting</title>
 <meta name="description" content="MyClinicus helps primary care clinics build Chronic Care Management (CCM) programs their own staff can run, with clinical pharmacist setup, training and oversight. RPM program support on your existing vendor.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect x='17' y='3' width='14' height='42' rx='7' fill='%232563EB'/%3E%3Crect x='3' y='17' width='42' height='14' rx='7' fill='%230B1B33'/%3E%3Crect x='17' y='17' width='14' height='14' fill='%2360A5FA'/%3E%3C/svg%3E" type="image/svg+xml">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath d='M35.3 12.7A16 16 0 1 0 35.3 35.3' stroke='%232563EB' stroke-width='7' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='24' cy='24' r='5.5' fill='%230B1B33'/%3E%3C/svg%3E" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -19,7 +19,7 @@ button{font:inherit}
 .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
 section{padding:88px 0}
 .eyebrow{font-size:13px;font-weight:800;color:#2563EB;letter-spacing:.6px;text-transform:uppercase}
-.h2{font-size:42px;letter-spacing:-1.2px;font-weight:800;line-height:1.1}
+.h2{font-size:44px;letter-spacing:-1.6px;font-weight:800;line-height:1.08}
 .lead{font-size:18px;line-height:1.6;color:#475569}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #EEF2F7}
@@ -62,6 +62,16 @@ header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdro
 .faq .plus{flex:none;width:30px;height:30px;border-radius:999px;background:#EAF1FF;color:#2563EB;display:flex;align-items:center;justify-content:center;font-size:20px;transition:transform .25s}
 .faq button[aria-expanded="true"] .plus{transform:rotate(45deg)}
 .faq p{padding:0 22px 20px;font-size:15px;line-height:1.6;color:#475569}
+header.scrolled{box-shadow:0 6px 24px rgba(11,27,51,.08)}
+.links a.active{color:#2563EB}
+.links a:not(.btn){position:relative}
+.links a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:#2563EB;border-radius:2px;transform:scaleX(0);transition:transform .25s}
+.links a:not(.btn):hover::after,.links a.active::after{transform:scaleX(1)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+.grid .reveal:nth-child(2){transition-delay:.08s}.grid .reveal:nth-child(3){transition-delay:.16s}.grid .reveal:nth-child(4){transition-delay:.24s}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:760px){.links a:not(.btn){display:none}}
 @media (max-width:640px){.hero h1{font-size:40px}.h2{font-size:32px}section{padding:64px 0}.links{gap:6px 16px}}
 </style>
 </head>
@@ -69,7 +79,7 @@ header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdro
 
 <header>
 <div class="wrap nav">
-<a class="brand" href="#top"><svg width="32" height="32" viewBox="0 0 48 48" aria-hidden="true"><rect x="17" y="3" width="14" height="42" rx="7" fill="#2563EB"/><rect x="3" y="17" width="42" height="14" rx="7" fill="#0B1B33"/><rect x="17" y="17" width="14" height="14" fill="#60A5FA"/></svg>MyClinicus</a>
+<a class="brand" href="#top"><svg width="32" height="32" viewBox="0 0 48 48" aria-hidden="true"><path d="M35.3 12.7A16 16 0 1 0 35.3 35.3" stroke="#2563EB" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="24" cy="24" r="5.5" fill="#0B1B33"/></svg>MyClinicus</a>
 <nav class="links" aria-label="Main">
 <a href="#programs">Programs</a>
 <a href="#workflow">The CCM cycle</a>
@@ -124,7 +134,6 @@ header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdro
 <button type="button" class="lift"><span class="num">03</span><span class="title">Pharmacist oversight</span><span class="more">Medication reviews, care plan sign-off and red flags escalated to the physician.</span></button>
 <button type="button" class="lift"><span class="num">04</span><span class="title">Monthly audit</span><span class="more">We check minutes and notes against CMS rules before anything is billed.</span></button>
 </div>
-<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;align-items:center"><span style="font-size:13px;color:#64748B;margin-right:4px">Codes your team will document for:</span><span class="code">99490</span><span class="code">99439</span></div>
 </div>
 
 <div class="panel" id="panel-rpm" role="tabpanel" aria-labelledby="tab-rpm" hidden style="width:100%;flex-direction:column;align-items:center;gap:24px">
@@ -136,7 +145,6 @@ header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdro
 <button type="button" class="lift"><span class="num">03</span><span class="title">Staff training</span><span class="more">Your team learns device onboarding, reading review and live follow-up calls.</span></button>
 <button type="button" class="lift"><span class="num">04</span><span class="title">Cost control</span><span class="more">Rules for inactive devices so you are not paying for patients who never send readings.</span></button>
 </div>
-<div style="display:flex;flex-wrap:wrap;justify-content:center;gap:8px;align-items:center"><span style="font-size:13px;color:#64748B;margin-right:4px">Codes your team will document for:</span><span class="code">99453</span><span class="code">99454</span><span class="code">99445</span><span class="code">99457</span><span class="code">99458</span></div>
 </div>
 </div>
 </section>
@@ -152,7 +160,7 @@ header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdro
 <button type="button" class="lift"><span style="display:flex;align-items:center;justify-content:space-between"><span style="font-size:30px;font-weight:800;color:#2563EB;letter-spacing:-1px">01</span><span class="code" style="border-radius:999px">Your EHR</span></span><span class="title">Pull your patient list</span><span class="more">We start from your active patients and their diagnoses, with no extra work for your front desk.</span></button>
 <button type="button" class="lift"><span style="display:flex;align-items:center;justify-content:space-between"><span style="font-size:30px;font-weight:800;color:#2563EB;letter-spacing:-1px">02</span><span class="code" style="border-radius:999px">Eligibility</span></span><span class="title">Identify who qualifies</span><span class="more">Patients with two or more chronic conditions are flagged, consented and enrolled.</span></button>
 <button type="button" class="lift"><span style="display:flex;align-items:center;justify-content:space-between"><span style="font-size:30px;font-weight:800;color:#2563EB;letter-spacing:-1px">03</span><span class="code" style="border-radius:999px">Monthly</span></span><span class="title">Calls, care plans, documentation</span><span class="more">Your coordinators make the calls and log real minutes against an up-to-date care plan.</span></button>
-<button type="button" class="lift"><span style="display:flex;align-items:center;justify-content:space-between"><span style="font-size:30px;font-weight:800;color:#2563EB;letter-spacing:-1px">04</span><span class="code" style="border-radius:999px">Billing</span></span><span class="title">Generate the codes</span><span class="more">99490 and 99439 are assigned from documented time and checked before your biller submits.</span></button>
+<button type="button" class="lift"><span style="display:flex;align-items:center;justify-content:space-between"><span style="font-size:30px;font-weight:800;color:#2563EB;letter-spacing:-1px">04</span><span class="code" style="border-radius:999px">Billing</span></span><span class="title">Generate the codes</span><span class="more">Codes are assigned only from documented time and checked before your biller submits.</span></button>
 </div>
 </div>
 </section>
@@ -236,6 +244,19 @@ header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdro
       if(!open){b.setAttribute('aria-expanded','true');b.nextElementSibling.hidden=false;}
     });
   });
+
+  var hdr=document.querySelector('header');
+  function onScroll(){hdr.classList.toggle('scrolled',window.scrollY>8);}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  var els=document.querySelectorAll('.grid > *, .h2, .lead, .hero-cards .lift');
+  els.forEach(function(e){e.classList.add('reveal');});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.12});
+    els.forEach(function(e){io.observe(e);});
+    var navLinks={};document.querySelectorAll('.links a:not(.btn)').forEach(function(a){navLinks[a.getAttribute('href').slice(1)]=a;});
+    var so=new IntersectionObserver(function(es){es.forEach(function(en){var a=navLinks[en.target.id];if(a&&en.isIntersecting){Object.values(navLinks).forEach(function(x){x.classList.remove('active');});a.classList.add('active');}});},{rootMargin:'-45% 0px -50% 0px'});
+    Object.keys(navLinks).forEach(function(id){var sec=document.getElementById(id);if(sec)so.observe(sec);});
+  } else { els.forEach(function(e){e.classList.add('in');}); }
 })();
 </script>
 </body>
